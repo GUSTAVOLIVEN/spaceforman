@@ -1,0 +1,148 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+header{
+    background-color: #bbbbbb;
+}
+nav{
+    position: absolute;
+    top: 126px;
+    right: 0;
+}
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bolder;
+    font-size: 22px;
+}
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+.caixa{
+    width: 940px;
+    margin: 0 auto;
+    position: relative;
+}
+
+footer{
+    text-align: center;
+    background-color: #cccccc;
+    background-image: url(./bg.jpg);
+    padding: 40px 0;
+}
+#copy{
+    color: white;
+    font-size: 13px;
+    margin: 20px 0 0 0;
+}  
+
+.titulo-principal{
+    
+    font-size: 2em;
+    margin: 0 0 1em;
+    text-align: center;
+    clear: left;
+}
+.banner{
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+.principal p{
+    margin: 0 0 1em;
+}
+.principal strong{
+    font-weight: bolder;
+}
+.principal em{
+    font-style: italic;
+}
+.img-beneficios{
+    width: 60%;
+    opacity: 1;
+    transition: 400ms;
+    box-shadow: #000000 5px 5px 15px;
+
+}
+.img-beneficios:hover{
+    opacity: 0.3;
+    transition: 400ms;
+}
+.utensilios{
+    width: 150px;
+    float: left;
+    margin: 0 20px 20px 0;
+}
+.mapa{
+    padding: 3em 0;
+    width: 940px;
+    margin: 0 auto;
+}
+.mapa p{
+    margin: 0 0 3em;
+}
+.video{
+    width: 940px;
+    margin: 0 auto 3em auto;
+    text-align: center;
+}
+#conteudo-beneficios {
+    width: 640px;
+}
+#lista-beneficios {
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+}
+.beneficios{
+    padding: 3em 0;
+
+}
+.itens{
+    line-height: 1.5;
+}
+.itens:first-child{
+    font-weight: bold;
+}
+.principal{
+    padding: 3em 0;
+    width: 940px;
+    margin: 0 auto;
+  }
+main{
+    background: linear-gradient(#fefefe, #888888, #000000);
+}
+#mapa-conteudo{
+    width: 940px;
+    margin: 0 auto;
+}
+.itens::before{
+    content: "★";
+}
+@media screen and (max-width: 480px) {
+    .caixa, .principal, .mapa, .video, #mapa-conteudo, #conteudo-beneficios, main, header, .video iframe, .banner {
+        width: auto;
+
+    }
+    nav{
+        position: static;
+        text-align: center;
+        margin: 1em 0;
+    }
+    h1{
+        text-align: center;
+    }
+    .lista-beneficios, .img-beneficios{
+        width: 100%;
+    }
+    .video iframe{
+        width: 100%;
+        height: auto;
+    }
+}

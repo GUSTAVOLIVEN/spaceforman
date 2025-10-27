@@ -1,0 +1,105 @@
+header{
+    background-color: #bbbbbb;
+}
+nav{
+    position: absolute;
+    top: 126px;
+    right: 0;
+}
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bolder;
+    font-size: 22px;
+}
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+.caixa{
+    width: 940px;
+    margin: 0 auto;
+    position: relative;
+}
+.produtos li{
+    margin: 10px;
+    box-shadow: #000000 7px 7px 7px;
+    border-radius: 10px;
+    border: #000000 2px solid;
+    display: inline-block;
+    padding: 30px 20px;
+    vertical-align: top;
+    text-align: center;
+    width: 30%;
+    box-sizing: border-box;
+    transition: all 0.5s;
+}
+.produtos{
+    width: 940px;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+.preço{
+    font-weight: bolder;
+    font-size: 22px;
+    margin-top: 10px;
+}
+.produtos h2{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.descricao{
+    font-size: 18px;
+
+}
+.produtos li:hover{
+    transform: scale(1.1);
+    transition: all 0.5s;
+    box-shadow: #00000071 7px 7px 7px
+}
+.produtos li:hover .preço{
+    color: #c78c19;
+    transition: all 0.5s;
+}
+.produtos li:active{
+    border-color: #088c19;
+    transition:none;
+    transform: scale3d(2);
+}
+footer{
+    text-align: center;
+    background-color: #cccccc;
+    background-image: url(./bg.jpg);
+    padding: 40px 0;
+}
+#copy{
+    color: white;
+    font-size: 13px;
+    margin: 20px 0 0 0;
+}  
+@media screen and (max-width: 480px){
+    .produtos{
+        width: 100%;
+        padding: 20px 0;
+    }
+    .produtos li{
+        width: 80%;
+        margin: 20px auto;
+        display: block;
+    }
+    .caixa{
+        width: auto;
+    }
+    h1{text-align: center;
+    }
+    nav{
+        position: static;
+        text-align: center;
+        margin-top: 20px;
+    }
+}

@@ -1,0 +1,113 @@
+header{
+    background-color: #bbbbbb;
+}
+nav{
+    position: absolute;
+    top: 126px;
+    right: 0;
+}
+nav li{
+    display: inline;
+    margin: 0 0 0 15px;
+}
+nav a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000000;
+    font-weight: bolder;
+    font-size: 22px;
+}
+nav a:hover{
+    color: #c78c19;
+    text-decoration: underline;
+}
+.caixa{
+    width: 940px;
+    margin: 0 auto;
+    position: relative;
+}
+footer{
+    text-align: center;
+    background-color: #cccccc;
+    background-image: url(./bg.jpg);
+    padding: 40px 0;
+}
+#copy{
+    color: white;
+    font-size: 13px;
+    margin: 20px 0 0 0;
+}  
+main{
+    width: 940px;
+    margin: 0 auto;
+}
+form{
+    margin: 40px 0;
+}
+form label, form legend{
+    display: block;
+    margin: 0px 0 10px 0;
+    font-size: 20px;
+}
+.input-padrao{
+    display: block;
+    margin: 0 0 20px 0;
+    width: 50%;
+    text-align: justify;
+    font-size: 25px;
+    
+}
+#enviar{
+    background-color: rgba(3, 6, 165, 0.432);
+    width: 40%;
+    padding: 15px 0;
+    margin: 20px 0;
+    color: white;
+    font-size: 18px;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+#enviar:hover{
+    background-color: darkorange;
+    transition: 0.5s;
+    transform: rotate(10deg) scale(1.2);
+}
+table{
+    margin: 20px 0 40px;
+}
+table td, table th{
+    border: 1px solid black;
+    padding: 8px 15px;
+    text-align: center;
+}
+thead{
+    background-color: #555555;
+    color : white;
+    font-weight: bolder;
+}
+@media screen and (max-width: 480px){
+    .caixa, main{
+        width: auto;
+        padding: 0 10px0 0 10px;
+    }
+    h1{
+        text-align: center;
+    }
+    nav{
+        position: static;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .enviar{
+        width: 80%;
+        padding: 10px;
+        font-size: 16px;
+    }
+    .input-padrao{
+        width: 90%;
+        padding: 10px;
+    }
+}
